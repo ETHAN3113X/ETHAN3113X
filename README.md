@@ -13,10 +13,9 @@ At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also wor
 </p>
 
 <p align="center">
-  <strong>AI profiles</strong><br>
-  <a href="https://claude.ai/u/ethan3113x"><img src="./assets/link-claude.svg" alt="Claude" width="66" height="18" align="absmiddle"></a>
-  <a href="https://chatgpt.com/u/ethan3113x"><img src="./assets/link-chatgpt.svg" alt="ChatGPT" width="80" height="18" align="absmiddle"></a>
-  <a href="https://higgsfield.ai/@ethan3113x"><img src="./assets/link-higgsfield.svg" alt="Higgsfield" width="83" height="18" align="absmiddle"></a>
+  <a href="https://claude.ai/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-claude-compact.svg"><img src="./assets/link-claude.svg" alt="Claude" align="absmiddle"></picture></a>
+  <a href="https://chatgpt.com/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-chatgpt-compact.svg"><img src="./assets/link-chatgpt.svg" alt="ChatGPT" align="absmiddle"></picture></a>
+  <a href="https://higgsfield.ai/@ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-higgsfield-compact.svg"><img src="./assets/link-higgsfield.svg" alt="Higgsfield" align="absmiddle"></picture></a>
 </p>
 
 <p align="center">
