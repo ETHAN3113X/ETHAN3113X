@@ -13,6 +13,16 @@ At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also wor
 </p>
 
 <p align="center">
+  <strong>AI profiles</strong>
+  &nbsp;·&nbsp;
+  <a href="https://claude.ai/u/ethan3113x">Claude</a>
+  &nbsp;·&nbsp;
+  <a href="https://chatgpt.com/u/ethan3113x">ChatGPT</a>
+  &nbsp;·&nbsp;
+  <a href="https://higgsfield.ai/@ethan3113x">Higgsfield</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/ETHAN3113X?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/ETHAN3113X?affiliations=OWNER&amp;style=flat&amp;label=Public%20repo%20stars&amp;labelColor=2f3439&amp;color=8b6e48" alt="Total stars received by my public repositories"></a>
 </p>
 
