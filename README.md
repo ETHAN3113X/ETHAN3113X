@@ -4,22 +4,19 @@ I’m **Ethan Chuah (RUIYI 睿翊)**, founder of **ENVOCS Studio** in Malaysia. 
 
 At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also work on UI/UX, frontend design, video marketing, and generative AI production.
 
+<!-- A word joiner keeps each inline image and its label on the same line. -->
+
 <p align="center">
-  <a href="https://envocs.my/"><img src="https://envocs.my/apple-touch-icon.png" alt="" width="16" height="16" align="absmiddle">&nbsp;ENVOCS Studio</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://envocs.my/portfolio/"><img src="./assets/link-creative-portfolio.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Creative portfolio</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/ethan3113x/"><img src="https://static.licdn.com/sc/h/2if24wp7oqlodqdlgei1n1520" alt="" width="16" height="16" align="absmiddle">&nbsp;LinkedIn</a>
+  <a href="https://envocs.my/"><img src="https://envocs.my/apple-touch-icon.png" alt="" width="16" height="16" align="absmiddle">&#8288;&nbsp;ENVOCS&nbsp;Studio</a>&ensp;
+  <a href="https://envocs.my/portfolio/"><img src="./assets/link-creative-portfolio.svg" alt="" width="16" height="16" align="absmiddle">&#8288;&nbsp;Portfolio</a>&ensp;
+  <a href="https://www.linkedin.com/in/ethan3113x/"><img src="https://static.licdn.com/sc/h/2if24wp7oqlodqdlgei1n1520" alt="" width="16" height="16" align="absmiddle">&#8288;&nbsp;LinkedIn</a>
 </p>
 
 <p align="center">
-  <strong>AI profiles</strong>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://claude.ai/u/ethan3113x"><img src="https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/cd02a42d9-Vq_H3mgS.svg" alt="" width="16" height="16" align="absmiddle">&nbsp;Claude</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://chatgpt.com/u/ethan3113x"><img src="https://chatgpt.com/unauth-mweb/images/favicon-48x48.png" alt="" width="16" height="16" align="absmiddle">&nbsp;ChatGPT</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://higgsfield.ai/@ethan3113x"><img src="https://higgsfield.ai/icon.png" alt="" width="16" height="16" align="absmiddle">&nbsp;Higgsfield</a>
+  <strong>AI profiles</strong><br>
+  <a href="https://claude.ai/u/ethan3113x"><img src="https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/cd02a42d9-Vq_H3mgS.svg" alt="" width="16" height="16" align="absmiddle">&#8288;&nbsp;Claude</a>&ensp;
+  <a href="https://chatgpt.com/u/ethan3113x"><img src="https://chatgpt.com/unauth-mweb/images/favicon-48x48.png" alt="" width="16" height="16" align="absmiddle">&#8288;&nbsp;ChatGPT</a>&ensp;
+  <a href="https://higgsfield.ai/@ethan3113x"><img src="https://higgsfield.ai/icon.png" alt="" width="16" height="16" align="absmiddle">&#8288;&nbsp;Higgsfield</a>
 </p>
 
 <p align="center">
