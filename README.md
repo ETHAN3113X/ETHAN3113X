@@ -5,21 +5,21 @@ I’m **Ethan Chuah (RUIYI 睿翊)**, founder of **ENVOCS Studio** in Malaysia. 
 At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also work on UI/UX, frontend design, video marketing, and generative AI production.
 
 <p align="center">
-  <a href="https://envocs.my/"><img src="./assets/link-envocs-studio.svg" alt="ENVOCS Studio" width="30%"></a>
-  &nbsp;
-  <a href="https://envocs.my/portfolio/"><img src="./assets/link-creative-portfolio.svg" alt="Creative portfolio" width="30%"></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/ethan3113x/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="30%"></a>
+  <a href="https://envocs.my/"><img src="https://envocs.my/apple-touch-icon.png" alt="" width="24" height="24" align="middle">&nbsp;ENVOCS Studio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://envocs.my/portfolio/"><img src="./assets/link-creative-portfolio.svg" alt="" width="24" height="24" align="middle">&nbsp;Creative portfolio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/ethan3113x/"><img src="https://static.licdn.com/sc/h/2if24wp7oqlodqdlgei1n1520" alt="" width="24" height="24" align="middle">&nbsp;LinkedIn</a>
 </p>
 
-<p align="center"><strong>AI profiles</strong></p>
-
 <p align="center">
-  <a href="https://claude.ai/u/ethan3113x"><img src="./assets/link-claude.svg" alt="Claude" width="30%"></a>
-  &nbsp;
-  <a href="https://chatgpt.com/u/ethan3113x"><img src="./assets/link-chatgpt.svg" alt="ChatGPT" width="30%"></a>
-  &nbsp;
-  <a href="https://higgsfield.ai/@ethan3113x"><img src="./assets/link-higgsfield.svg" alt="Higgsfield" width="30%"></a>
+  <strong>AI profiles</strong>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://claude.ai/u/ethan3113x"><img src="https://assets-proxy.anthropic.com/claude-ai/v2/assets/v1/cd02a42d9-Vq_H3mgS.svg" alt="" width="24" height="24" align="middle">&nbsp;Claude</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://chatgpt.com/u/ethan3113x"><img src="https://chatgpt.com/unauth-mweb/images/favicon-48x48.png" alt="" width="24" height="24" align="middle">&nbsp;ChatGPT</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://higgsfield.ai/@ethan3113x"><img src="https://higgsfield.ai/icon.png" alt="" width="24" height="24" align="middle">&nbsp;Higgsfield</a>
 </p>
 
 <p align="center">
