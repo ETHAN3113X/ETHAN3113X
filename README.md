@@ -5,21 +5,21 @@ I’m **Ethan Chuah (RUIYI 睿翊)**, founder of **ENVOCS Studio** in Malaysia. 
 At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also work on UI/UX, frontend design, video marketing, and generative AI production.
 
 <p align="center">
-  <a href="https://envocs.my/"><strong>ENVOCS Studio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://envocs.my/portfolio/"><strong>Creative portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ethan3113x/"><strong>LinkedIn</strong></a>
+  <a href="https://envocs.my/"><img src="./assets/link-envocs-studio.svg" alt="ENVOCS Studio" width="30%"></a>
+  &nbsp;
+  <a href="https://envocs.my/portfolio/"><img src="./assets/link-creative-portfolio.svg" alt="Creative portfolio" width="30%"></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/ethan3113x/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="30%"></a>
 </p>
 
+<p align="center"><strong>AI profiles</strong></p>
+
 <p align="center">
-  <strong>AI profiles</strong>
-  &nbsp;·&nbsp;
-  <a href="https://claude.ai/u/ethan3113x">Claude</a>
-  &nbsp;·&nbsp;
-  <a href="https://chatgpt.com/u/ethan3113x">ChatGPT</a>
-  &nbsp;·&nbsp;
-  <a href="https://higgsfield.ai/@ethan3113x">Higgsfield</a>
+  <a href="https://claude.ai/u/ethan3113x"><img src="./assets/link-claude.svg" alt="Claude" width="30%"></a>
+  &nbsp;
+  <a href="https://chatgpt.com/u/ethan3113x"><img src="./assets/link-chatgpt.svg" alt="ChatGPT" width="30%"></a>
+  &nbsp;
+  <a href="https://higgsfield.ai/@ethan3113x"><img src="./assets/link-higgsfield.svg" alt="Higgsfield" width="30%"></a>
 </p>
 
 <p align="center">
