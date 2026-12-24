@@ -7,9 +7,9 @@ At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also wor
 <!-- Each link graphic keeps its favicon and label together when space is tight. -->
 
 <p align="center">
-  <a href="https://envocs.my/"><img src="./assets/link-envocs-studio.svg" alt="ENVOCS Studio" width="124" height="18" align="absmiddle"></a>
-  <a href="https://envocs.my/portfolio/"><img src="./assets/link-creative-portfolio.svg" alt="Portfolio" width="73" height="18" align="absmiddle"></a>
-  <a href="https://www.linkedin.com/in/ethan3113x/"><img src="./assets/link-linkedin.svg" alt="LinkedIn" width="75" height="18" align="absmiddle"></a>
+  <a href="https://envocs.my/"><picture><source media="(max-width: 380px)" srcset="./assets/link-envocs-studio-compact.svg"><img src="./assets/link-envocs-studio.svg" alt="ENVOCS Studio" align="absmiddle"></picture></a>
+  <a href="https://envocs.my/portfolio/"><picture><source media="(max-width: 380px)" srcset="./assets/link-creative-portfolio-compact.svg"><img src="./assets/link-creative-portfolio.svg" alt="Portfolio" align="absmiddle"></picture></a>
+  <a href="https://www.linkedin.com/in/ethan3113x/"><picture><source media="(max-width: 380px)" srcset="./assets/link-linkedin-compact.svg"><img src="./assets/link-linkedin.svg" alt="LinkedIn" align="absmiddle"></picture></a>
 </p>
 
 <p align="center">
