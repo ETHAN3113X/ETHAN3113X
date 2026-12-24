@@ -1,10 +1,20 @@
-![Ethan Chuah, @ETHAN3113X. Creative systems and developer tools, engraved on a metal film slate.](./assets/cover.jpg)
+<a href="./assets/cover.jpg"><img src="./assets/cover-rounded.svg" alt="Ethan Chuah, @ETHAN3113X. Creative systems and developer tools, engraved on a metal film slate."></a>
 
 I’m **Ethan Chuah (RUIYI 睿翊)**, founder of **ENVOCS Studio** in Malaysia. I started in video, photography, and design. These days I build AI workflows for creative production and marketing, and turn recurring production tasks into tools I can use on the next project.
 
-At **WJ DIGITAL**, I work on UI/UX and frontend design for **WayJet AI**, alongside video marketing and generative AI production.
+At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also work on UI/UX, frontend design, video marketing, and generative AI production.
 
-[**ENVOCS Studio**](https://envocs.my/) · [**Creative portfolio**](https://envocs.my/portfolio/) · [**LinkedIn**](https://www.linkedin.com/in/ethan3113x/)
+<p align="center">
+  <a href="https://envocs.my/"><strong>ENVOCS Studio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://envocs.my/portfolio/"><strong>Creative portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ethan3113x/"><strong>LinkedIn</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ETHAN3113X?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/ETHAN3113X?affiliations=OWNER&amp;style=flat&amp;label=Public%20repo%20stars&amp;labelColor=2f3439&amp;color=8b6e48" alt="Total stars received by my public repositories"></a>
+</p>
 
 ## Selected projects
 
@@ -12,9 +22,13 @@ At **WJ DIGITAL**, I work on UI/UX and frontend design for **WayJet AI**, alongs
 
 Give AI-written code an independent review before it ships. Review Claude Code’s changes with Codex, approve the exact patch, and verify what lands.
 
+<a href="https://github.com/ETHAN3113X/patch-handoff/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-655641?style=flat&amp;labelColor=2f3439" alt="Patch Handoff license: MITNC-1.0"></a>
+
 ### <img src="./assets/clean-my-codex.svg" width="26" height="26" align="top" alt=""> [clean-my-codex](https://github.com/ETHAN3113X/clean-my-codex)
 
 A desktop tool for managing local Codex chats. Review sessions, repair workspace paths, and recover records from a reversible Trash Bin.
+
+<a href="https://github.com/ETHAN3113X/clean-my-codex/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ETHAN3113X/clean-my-codex?style=flat&amp;labelColor=2f3439&amp;color=576574" alt="Clean My Codex license: MIT"></a>
 
 ## What I’m exploring
 
