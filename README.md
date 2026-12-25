@@ -1,8 +1,12 @@
 <a href="./assets/cover.jpg"><img src="./assets/cover-rounded.svg" alt="Ethan Chuah, @ETHAN3113X. Creative systems and developer tools, engraved on a metal film slate."></a>
 
-I’m **Ethan Chuah (RUIYI 睿翊)**, founder of **ENVOCS Studio** in Malaysia. I started in video, photography, and design. These days I build AI workflows for creative production and marketing, and turn recurring production tasks into tools I can use on the next project.
+<p align="center">
+  I’m <strong>Ethan Chuah (RUIYI 睿翊)</strong>, founder of <strong>ENVOCS Studio</strong> in Malaysia. I started in video, photography, and design. These days I build AI workflows for creative production and marketing, and turn recurring production tasks into tools I can use on the next project.
+</p>
 
-At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also work on UI/UX, frontend design, video marketing, and generative AI production.
+<p align="center">
+  At <strong>WJ DIGITAL</strong>, I research and develop features for <strong>WayJet AI</strong>. I also work on UI/UX, frontend design, video marketing, and generative AI production.
+</p>
 
 <!-- Each link graphic keeps its favicon and label together when space is tight. -->
 
