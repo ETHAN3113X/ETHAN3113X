@@ -11,18 +11,9 @@
 <!-- Each link graphic keeps its favicon and label together when space is tight. -->
 
 <table align="center" role="region" aria-label="Profile links" tabindex="0">
-  <tbody>
-    <tr>
-      <td nowrap align="center">
-        <a href="https://envocs.my/"><picture><source media="(max-width: 380px)" srcset="./assets/link-envocs-studio-rounded-compact.svg"><img src="./assets/link-envocs-studio-rounded.svg" alt="ENVOCS Studio" align="absmiddle"></picture></a>
-        <a href="https://envocs.my/portfolio/"><picture><source media="(max-width: 380px)" srcset="./assets/link-creative-portfolio-rounded-compact.svg"><img src="./assets/link-creative-portfolio-rounded.svg" alt="Portfolio" align="absmiddle"></picture></a>
-        <a href="https://www.linkedin.com/in/ethan3113x/"><picture><source media="(max-width: 380px)" srcset="./assets/link-linkedin-rounded-compact.svg"><img src="./assets/link-linkedin-rounded.svg" alt="LinkedIn" align="absmiddle"></picture></a>
-        <a href="https://claude.ai/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-claude-rounded-compact.svg"><img src="./assets/link-claude-rounded.svg" alt="Claude" align="absmiddle"></picture></a>
-        <a href="https://chatgpt.com/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-chatgpt-rounded-compact.svg"><img src="./assets/link-chatgpt-rounded.svg" alt="ChatGPT" align="absmiddle"></picture></a>
-        <a href="https://higgsfield.ai/@ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-higgsfield-rounded-compact.svg"><img src="./assets/link-higgsfield-rounded.svg" alt="Higgsfield" align="absmiddle"></picture></a>
-      </td>
-    </tr>
-  </tbody>
+  <caption>
+    <pre><a href="https://envocs.my/"><picture><source media="(max-width: 380px)" srcset="./assets/link-envocs-studio-rounded-compact.svg"><img src="./assets/link-envocs-studio-rounded.svg" alt="ENVOCS Studio" align="absmiddle"></picture></a> <a href="https://envocs.my/portfolio/"><picture><source media="(max-width: 380px)" srcset="./assets/link-creative-portfolio-rounded-compact.svg"><img src="./assets/link-creative-portfolio-rounded.svg" alt="Portfolio" align="absmiddle"></picture></a> <a href="https://www.linkedin.com/in/ethan3113x/"><picture><source media="(max-width: 380px)" srcset="./assets/link-linkedin-rounded-compact.svg"><img src="./assets/link-linkedin-rounded.svg" alt="LinkedIn" align="absmiddle"></picture></a> <a href="https://claude.ai/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-claude-rounded-compact.svg"><img src="./assets/link-claude-rounded.svg" alt="Claude" align="absmiddle"></picture></a> <a href="https://chatgpt.com/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-chatgpt-rounded-compact.svg"><img src="./assets/link-chatgpt-rounded.svg" alt="ChatGPT" align="absmiddle"></picture></a> <a href="https://higgsfield.ai/@ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-higgsfield-rounded-compact.svg"><img src="./assets/link-higgsfield-rounded.svg" alt="Higgsfield" align="absmiddle"></picture></a></pre>
+  </caption>
 </table>
 
 <p align="center">
