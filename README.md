@@ -21,7 +21,7 @@ At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also wor
 <p align="center">
   <a href="https://github.com/ETHAN3113X?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/ETHAN3113X?style=flat-square&amp;labelColor=2f3439&amp;affiliations=OWNER&amp;label=Stars&amp;color=8b6e48" alt="Stars received by my public repositories"></a>
   <a href="https://github.com/ETHAN3113X?tab=followers"><img src="https://img.shields.io/github/followers/ETHAN3113X?style=flat-square&amp;labelColor=2f3439&amp;label=Followers&amp;color=536166" alt="GitHub followers"></a>
-  <a href="https://github.com/ETHAN3113X?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;labelColor=2f3439&amp;url=https%3A%2F%2Fapi.github.com%2Fusers%2FETHAN3113X&amp;query=%24.public_repos&amp;label=Public+repos&amp;color=536166" alt="Number of public GitHub repositories"></a>
+  <a href="https://github.com/ETHAN3113X?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;labelColor=2f3439&amp;url=https%3A%2F%2Fapi.github.com%2Fusers%2FETHAN3113X&amp;query=%24.public_repos&amp;label=Repos&amp;color=536166" alt="Number of public GitHub repositories"></a>
 </p>
 
 ## Selected projects
@@ -31,7 +31,7 @@ At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also wor
 Give AI-written code an independent review before it ships. Review Claude Code’s changes with Codex, approve the exact patch, and verify what lands.
 
 <p>
-  <a href="https://github.com/ETHAN3113X/patch-handoff/actions/workflows/acceptance.yml"><img src="https://img.shields.io/github/actions/workflow/status/ETHAN3113X/patch-handoff/acceptance.yml?style=flat-square&amp;labelColor=2f3439&amp;branch=main&amp;event=push&amp;label=Acceptance" alt="Patch Handoff synthetic acceptance on main"></a>
+  <a href="https://github.com/ETHAN3113X/patch-handoff/actions/workflows/acceptance.yml"><img src="https://img.shields.io/github/actions/workflow/status/ETHAN3113X/patch-handoff/acceptance.yml?style=flat-square&amp;labelColor=2f3439&amp;branch=main&amp;event=push&amp;label=Tests" alt="Patch Handoff synthetic acceptance on main"></a>
   <a href="https://github.com/ETHAN3113X/patch-handoff/actions/workflows/github-code-scanning/codeql"><img src="https://img.shields.io/badge/dynamic/json?style=flat-square&amp;labelColor=2f3439&amp;url=https%3A%2F%2Fapi.github.com%2Frepos%2FETHAN3113X%2Fpatch-handoff%2Factions%2Fworkflows%2F464152877%2Fruns%3Fbranch%3Dmain%26per_page%3D1&amp;query=%24.workflow_runs%5B0%5D.conclusion&amp;label=CodeQL&amp;color=536166" alt="Patch Handoff CodeQL status on main"></a>
   <a href="https://github.com/ETHAN3113X/patch-handoff/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MITNC--1.0-655641?style=flat-square&amp;labelColor=2f3439&amp;label=License" alt="Patch Handoff license: MITNC-1.0"></a>
   <a href="https://github.com/ETHAN3113X/patch-handoff/stargazers"><img src="https://img.shields.io/github/stars/ETHAN3113X/patch-handoff?style=flat-square&amp;labelColor=2f3439&amp;label=Stars&amp;color=8b6e48" alt="Patch Handoff stars"></a>
