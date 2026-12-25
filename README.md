@@ -7,15 +7,15 @@ At **WJ DIGITAL**, I research and develop features for **WayJet AI**. I also wor
 <!-- Each link graphic keeps its favicon and label together when space is tight. -->
 
 <p align="center">
-  <a href="https://envocs.my/"><picture><source media="(max-width: 380px)" srcset="./assets/link-envocs-studio-compact.svg"><img src="./assets/link-envocs-studio.svg" alt="ENVOCS Studio" align="absmiddle"></picture></a>
-  <a href="https://envocs.my/portfolio/"><picture><source media="(max-width: 380px)" srcset="./assets/link-creative-portfolio-compact.svg"><img src="./assets/link-creative-portfolio.svg" alt="Portfolio" align="absmiddle"></picture></a>
-  <a href="https://www.linkedin.com/in/ethan3113x/"><picture><source media="(max-width: 380px)" srcset="./assets/link-linkedin-compact.svg"><img src="./assets/link-linkedin.svg" alt="LinkedIn" align="absmiddle"></picture></a>
+  <a href="https://envocs.my/"><picture><source media="(max-width: 380px)" srcset="./assets/link-envocs-studio-badge-compact.svg"><img src="./assets/link-envocs-studio.svg" alt="ENVOCS Studio" align="absmiddle"></picture></a>
+  <a href="https://envocs.my/portfolio/"><picture><source media="(max-width: 380px)" srcset="./assets/link-creative-portfolio-badge-compact.svg"><img src="./assets/link-creative-portfolio.svg" alt="Portfolio" align="absmiddle"></picture></a>
+  <a href="https://www.linkedin.com/in/ethan3113x/"><picture><source media="(max-width: 380px)" srcset="./assets/link-linkedin-badge-compact.svg"><img src="./assets/link-linkedin.svg" alt="LinkedIn" align="absmiddle"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://claude.ai/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-claude-compact.svg"><img src="./assets/link-claude.svg" alt="Claude" align="absmiddle"></picture></a>
-  <a href="https://chatgpt.com/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-chatgpt-compact.svg"><img src="./assets/link-chatgpt.svg" alt="ChatGPT" align="absmiddle"></picture></a>
-  <a href="https://higgsfield.ai/@ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-higgsfield-compact.svg"><img src="./assets/link-higgsfield.svg" alt="Higgsfield" align="absmiddle"></picture></a>
+  <a href="https://claude.ai/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-claude-badge-compact.svg"><img src="./assets/link-claude.svg" alt="Claude" align="absmiddle"></picture></a>
+  <a href="https://chatgpt.com/u/ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-chatgpt-badge-compact.svg"><img src="./assets/link-chatgpt.svg" alt="ChatGPT" align="absmiddle"></picture></a>
+  <a href="https://higgsfield.ai/@ethan3113x"><picture><source media="(max-width: 380px)" srcset="./assets/link-higgsfield-badge-compact.svg"><img src="./assets/link-higgsfield.svg" alt="Higgsfield" align="absmiddle"></picture></a>
 </p>
 
 <p align="center">
